@@ -11,8 +11,8 @@ def test_login():
 
         page.goto("https://afm2020.com/")
         page.fill("#txtCorporateId", "AFMDEMO")
-        page.fill("#txtUserName", "rohitk")
-        page.fill("#txtPassword", "Rohit@123")
+        page.fill("#txtUserName", "najam")
+        page.fill("#txtPassword", "Avaal@123")
 
         page.click("button:has-text('Sign In')")
         page.wait_for_load_state("networkidle")
